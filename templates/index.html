@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>A simple website built with Python and Flask.</p>
+    <a href="{{ url_for('about') }}" class="btn">Learn More</a>
+</section>
+
+<section class="features">
+    <h2>Features</h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>⚡ Fast</h3>
+            <p>Built with Flask, a lightweight and fast framework.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🎨 Clean Design</h3>
+            <p>Simple, modern, and responsive layout for all devices.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📝 Blog Ready</h3>
+            <p>Includes a blog section to share your thoughts.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
